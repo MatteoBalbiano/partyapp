@@ -1,0 +1,12 @@
+{
+  "refusalMessages": [
+    "Der Joker hat gesprochen. 🎲",
+    "Der Würfel wollte heute wohl im Mittelpunkt stehen.",
+    "Strategische Pause registriert. Die Aufgabe wartet.",
+    "Ein mutiger Schachzug des Jokers!",
+    "Die Aufgabe nimmt's sportlich. Weiter geht's!"
+  ],
+  "neutralPenaltyMessage": "Beim nächsten Zug kannst du wieder Punkte sammeln.",
+  "lastPlaceLabel": "Joker-Profi",
+  "lastPlaceMessage": "Die Abkürzung zum Punktesieg war besonders beliebt."
+}

@@ -1,0 +1,1 @@
+755: setPlayerStatus(players.length === 1 ? "Fügt mindestens einen weiteren Spieler hinzu!" : "");
